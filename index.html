@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Typing Speed Test</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <h1>
+                Type Faster.
+                <span>Think Faster.</span>
+            </h1>
+
+        </section>
+
+
+        <!-- TEST CARD -->
+
+        <section class="typing-card">
+
+            <!-- STATS -->
+
+            <div class="stats">
+
+                <div class="stat-box">
+
+                    <span class="stat-label">
+                        TIME
+                    </span>
+
+                    <strong id="timer">
+                        00
+                    </strong>
+
+                </div>
+
+
+                <div class="stat-box">
+
+                    <span class="stat-label">
+                        WPM
+                    </span>
+
+                    <strong id="wpm">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="stat-box">
+
+                    <span class="stat-label">
+                        ACCURACY
+                    </span>
+
+                    <strong id="accuracy">
+                        100%
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- TEXT -->
+
+            <div
+                id="textDisplay"
+                class="text-display"
+            >
+                Click the typing box below and start typing.
+            </div>
+
+
+            <!-- INPUT -->
+
+            <textarea
+                id="typingInput"
+                placeholder="Start typing here..."
+                spellcheck="false"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="off"
+            ></textarea>
+
+
+            <!-- PROGRESS -->
+
+            <div class="progress-area">
+
+                <div class="progress-info">
+
+                    <span>
+                        Progress
+                    </span>
+
+                    <span id="progressText">
+                        0%
+                    </span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div
+                        id="progress"
+                        class="progress"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BUTTON -->
+
+            <button
+                id="restartBtn"
+                class="restart-btn"
+            >
+                 Restart Test
+            </button>
+
+        </section>
+
+
+        <!-- RESULT -->
+
+        <section
+            id="resultCard"
+            class="result-card hidden"
+        >
+
+            <div class="result-icon">
+                🎉
+            </div>
+
+            <h2>
+                Test Complete!
+            </h2>
+
+            <p>
+                Great job! Here are your results.
+            </p>
+
+
+            <div class="result-grid">
+
+                <div>
+
+                    <strong id="finalWpm">
+                        0
+                    </strong>
+
+                    <span>
+                        WPM
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <strong id="finalAccuracy">
+                        0%
+                    </strong>
+
+                    <span>
+                        Accuracy
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <strong id="finalTime">
+                        0s
+                    </strong>
+
+                    <span>
+                        Time
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <button
+                id="tryAgainBtn"
+                class="try-again-btn"
+            >
+                Try Again
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
