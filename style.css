@@ -1,6 +1,4 @@
-/* =========================
-   RESET
-========================= */
+/* RESET */
 
 * {
     margin: 0;
@@ -9,9 +7,7 @@
 }
 
 
-/* =========================
-   BODY
-========================= */
+/*  BODY */
 
 body {
 
@@ -36,35 +32,6 @@ body {
         Arial,
         Helvetica,
         sans-serif;
-}
-
-
-/* =========================
-   NAVBAR
-========================= */
-
-.navbar {
-
-    width: 100%;
-
-    padding:
-        20px 7%;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-    border-bottom:
-        1px solid
-        rgba(255,255,255,0.08);
-
-    background:
-        rgba(5,5,7,0.75);
-
-    backdrop-filter:
-        blur(15px);
 }
 
 
@@ -132,9 +99,7 @@ body {
 }
 
 
-/* =========================
-   MAIN
-========================= */
+/*  MAIN */
 
 main {
 
@@ -149,9 +114,7 @@ main {
 }
 
 
-/* =========================
-   HERO
-========================= */
+/* HERO */
 
 .hero {
 
@@ -232,9 +195,7 @@ main {
 }
 
 
-/* =========================
-   TYPING CARD
-========================= */
+/* TYPING CARD */
 
 .typing-card {
 
@@ -260,9 +221,7 @@ main {
 }
 
 
-/* =========================
-   STATS
-========================= */
+/* STATS */
 
 .stats {
 
@@ -321,9 +280,7 @@ main {
 }
 
 
-/* =========================
-   TEXT DISPLAY
-========================= */
+/* TEXT DISPLAY */
 
 .text-display {
 
@@ -381,9 +338,7 @@ main {
 }
 
 
-/* =========================
-   TEXTAREA
-========================= */
+/* TEXTAREA */
 
 #typingInput {
 
@@ -442,9 +397,7 @@ main {
 }
 
 
-/* =========================
-   PROGRESS
-========================= */
+/* PROGRESS */
 
 .progress-area {
 
@@ -501,9 +454,7 @@ main {
 }
 
 
-/* =========================
-   RESTART BUTTON
-========================= */
+/* RESTART BUTTON */
 
 .restart-btn {
 
@@ -549,9 +500,7 @@ main {
 }
 
 
-/* =========================
-   RESULT CARD
-========================= */
+/* RESULT CARD */
 
 .result-card {
 
@@ -700,9 +649,7 @@ main {
 }
 
 
-/* =========================
-   FEATURES
-========================= */
+/* FEATURES */
 
 .features {
 
@@ -774,42 +721,11 @@ main {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
 
-footer {
-
-    width: 100%;
-
-    margin-top: auto;
-
-    padding:
-        30px;
-
-    text-align: center;
-
-    border-top:
-        1px solid
-        rgba(255,255,255,0.08);
-
-    color: #555;
-
-    font-size: 11px;
-}
-
-
-/* =========================
-   MOBILE
-========================= */
+/*  MOBILE*/
 
 @media (max-width: 650px) {
 
-    .navbar {
-
-        padding:
-            16px 5%;
-    }
 
 
     main {
